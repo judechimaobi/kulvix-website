@@ -1,0 +1,31 @@
+{
+  "name": "kulvix-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@studio-freight/lenis": "^1.0.42",
+    "@tailwindcss/postcss": "^4.1.14",
+    "framer-motion": "^10.12.16",
+    "lenis": "^1.0.37",
+    "lottie-react": "^2.4.1",
+    "lucide-react": "^0.286.0",
+    "next": "latest",
+    "postcss": "^8.5.6",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^4.1.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.6",
+    "@types/react": "^18.2.28",
+    "eslint": "8.49.0",
+    "eslint-config-next": "13.4.12",
+    "typescript": "^5.5.0"
+  }
+}
