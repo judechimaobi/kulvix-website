@@ -7,8 +7,8 @@ import SmoothScrollProvider from '@/components/layout/SmoothScrollProvider'
 const mont = Montserrat({ subsets: ['latin'], variable: '--font-mont' })
 
 export const metadata = {
-  title: 'Kulvix | Intelligent Radar Systems',
-  description: 'Cutting-edge radar and detection technology by Kulvix.',
+  title: 'Kulvix | Making Life Better',
+  description: 'Cutting-edge Tech Solutions by Kulvix.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

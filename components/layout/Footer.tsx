@@ -21,17 +21,17 @@ export default function Footer() {
           <h3 className="font-semibold text-gray-400 mb-4">Solutions</h3>
           <ul className="space-y-2 text-sm text-gray-600">
             <li>
-              <a href="/solutions/defense" className="hover:text-black transition">
+              <a href="/solutions" className="hover:text-black transition">
                 Smart E-commerce
               </a>
             </li>
             <li>
-              <a href="/solutions/aerospace" className="hover:text-black transition">
+              <a href="/solutions" className="hover:text-black transition">
                 Tech Empowerment & Upskilling
               </a>
             </li>
             <li>
-              <a href="/solutions/maritime" className="hover:text-black transition">
+              <a href="/solutions" className="hover:text-black transition">
                 Digital Transformation for Businesses
               </a>
             </li>
@@ -43,17 +43,17 @@ export default function Footer() {
           <h3 className="font-semibold text-gray-400 mb-4">Products</h3>
           <ul className="space-y-2 text-sm text-gray-600">
             <li>
-              <a href="/products/radar" className="hover:text-black transition">
+              <a href="https://restock.kulvix.com" className="hover:text-black transition">
                 Restock App
               </a>
             </li>
             <li>
-              <a href="/products/vision" className="hover:text-black transition">
+              <a href="https://kulvix.com/services/tech-academy" className="hover:text-black transition">
                 Kulvix Tech Academy (KUTA)
               </a>
             </li>
             <li>
-              <a href="/products/software" className="hover:text-black transition">
+              <a href="https://kulvix.com/services/tech-academy" className="hover:text-black transition">
                 Tech Services
               </a>
             </li>
@@ -70,7 +70,7 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="/blog" className="hover:text-black transition">
+              <a href="https://blog.kulvix.com/" className="hover:text-black transition">
                 Blog
               </a>
             </li>
