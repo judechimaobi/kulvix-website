@@ -49,7 +49,7 @@ export default function CTA() {
             dropdownItems={[
               { title: 'Restock App', href: 'https://restock.kulvix.com', external: true },
               { title: 'Apply for KUTA', href: 'https://kulvix.com/services/tech-academy', external: true },
-              { title: 'Contact Sales', href: '/contact' },
+              // { title: 'Contact Sales', href: '/contact' },
               { title: 'Work with Us', href: 'https://jobs.kulvix.com', external: true },
             ]}
           />

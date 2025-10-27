@@ -38,15 +38,15 @@ export default function ProductBanner() {
           {[
             {
               title: "Learn coding with real-world projects",
-              href: "https://anthropic.com/news/context-management",
+              href: "https://services.kulvix.com/tech-academy",
             },
             {
               title: "Get introduced to web3 and blockchain",
-              href: "https://anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
+              href: "https://services.kulvix.com/tech-academy",
             },
             {
               title: "Acquired creative design skills",
-              href: "https://www.anthropic.com/claude/sonnet",
+              href: "https://services.kulvix.com/tech-academy",
             },
           ].map((item, index) => (
             <motion.div

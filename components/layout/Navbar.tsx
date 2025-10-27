@@ -69,27 +69,37 @@ export default function Navbar() {
           <div className="relative w-28 h-8 overflow-hidden">
             <AnimatePresence mode="wait">
               {!scrolled ? (
-                <motion.img
-                  key="logo-light"
-                  src="/logo-icon.png"
-                  alt="Kulvix"
-                  className="absolute h-8"
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: -20 }}
-                  transition={{ duration: 0.5 }}
-                />
+                <a
+                  href="/"
+                  className="relative block h-8 w-28"
+                >
+                  <motion.img
+                    key="logo-light"
+                    src="/logo-icon.png"
+                    alt="Kulvix"
+                    className="absolute h-8"
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    exit={{ opacity: 0, x: -20 }}
+                    transition={{ duration: 0.5 }}
+                  />
+                </a>
               ) : (
-                <motion.img
-                  key="logo-dark"
-                  src="/logo-name.png"
-                  alt="Kulvix"
-                  className="absolute h-8"
-                  initial={{ opacity: 0, x: 60 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: -20 }} 
-                  transition={{ duration: 0.5 }}
-                />
+                <a
+                  href="/"
+                  className="relative block h-8 w-28"
+                >
+                  <motion.img
+                    key="logo-dark"
+                    src="/logo-name.png"
+                    alt="Kulvix"
+                    className="absolute h-8"
+                    initial={{ opacity: 0, x: 60 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    exit={{ opacity: 0, x: -20 }} 
+                    transition={{ duration: 0.5 }}
+                  />
+                </a>
               )}
             </AnimatePresence>
           </div>
@@ -141,9 +151,9 @@ export default function Navbar() {
                   transition={{ duration: 0.2 }}
                   className="absolute top-6 left-0 min-w-72 bg-white border border-gray-200 rounded-lg overflow-hidden"
                 >
-                  <Link href="/solutions/defense" className="block px-4 py-2 hover:bg-gray-100">Digital Transformation for Businesses</Link>
-                  <Link href="/solutions/aerospace" className="block px-4 py-2 hover:bg-gray-100">Smart Commerce & Logistics Solution</Link>
-                  <Link href="/solutions/maritime" className="block px-4 py-2 hover:bg-gray-100">Tech Empowerment & Workforce Upskilling</Link>
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Digital Transformation for Businesses</Link>
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Smart Commerce & Logistics Solution</Link>
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Tech Empowerment & Workforce Upskilling</Link>
                 </motion.div>
               )}
             </AnimatePresence>
@@ -213,7 +223,7 @@ export default function Navbar() {
           </div>
 
           <Link href="/about" className="hover:underline">About</Link>
-          <Link href="/contact" className="hover:underline">Contact</Link>
+          {/* <Link href="/contact" className="hover:underline">Contact</Link> */}
           <CTAButton
             label="Try Restock"
             href="https://restock.kulvix.com"
@@ -221,7 +231,7 @@ export default function Navbar() {
             dropdownItems={[
               { title: 'Restock App', href: 'https://restock.kulvix.com', external: true },
               { title: 'Apply for KUTA', href: 'https://kulvix.com/services/tech-academy', external: true },
-              { title: 'Contact Sales', href: '/contact' },
+              // { title: 'Contact Sales', href: '/contact' },
               { title: 'Work with Us', href: 'https://jobs.kulvix.com', external: true },
             ]}
           />
@@ -242,14 +252,117 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden px-6 pb-4 bg-white border-t border-gray-100"
+            className="md:hidden px-6 py-6 pb-4 bg-white border-t border-gray-100"
           >
             <div className="flex flex-col gap-3">
+          <div
+            className="relative group cursor-pointer"
+            onMouseEnter={() => setActiveDropdown('solutions')}
+            onMouseLeave={() => setActiveDropdown(null)}
+          >
+            <div className="flex items-center gap-1 hover:underline">
+              <span>Solutions</span>
+              <motion.div
+                animate={{ rotate: activeDropdown === 'solutions' ? 180 : 0 }}
+                transition={{ duration: 0.2 }}
+              >
+                <ChevronDown size={16} />
+              </motion.div>
+            </div>
+
+            <AnimatePresence>
+              {activeDropdown === 'solutions' && (
+                <motion.div
+                  initial="hidden"
+                  animate="visible"
+                  exit="hidden"
+                  variants={dropdownVariants}
+                  transition={{ duration: 0.2 }}
+                  className="absolute top-6 left-0 min-w-72 bg-white border border-gray-200 rounded-lg overflow-hidden z-50"
+                >
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Digital Transformation for Businesses</Link>
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Smart Commerce & Logistics Solution</Link>
+                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Tech Empowerment & Workforce Upskilling</Link>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+
+          <div
+            className="relative group cursor-pointer"
+            onMouseEnter={() => setActiveDropdown('products')}
+            onMouseLeave={() => setActiveDropdown(null)}
+          >
+            <div className="flex items-center gap-1 hover:underline">
+              <span>Products</span>
+              <motion.div
+                animate={{ rotate: activeDropdown === 'products' ? 180 : 0 }}
+                transition={{ duration: 0.2 }}
+              >
+                <ChevronDown size={16} />
+              </motion.div>
+            </div>
+            <AnimatePresence>
+              {activeDropdown === 'products' && (
+                <motion.div
+                  initial="hidden"
+                  animate="visible"
+                  exit="hidden"
+                  variants={dropdownVariants}
+                  transition={{ duration: 0.2 }}
+                  className="absolute top-6 left-0 min-w-64 bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden z-50"
+                >
+                  {[
+                    {
+                      title: "Restock App",
+                      desc: "Smart commerce & logistics system",
+                      href: "https://restock.kulvix.com",
+                    },
+                    {
+                      title: "KUTA",
+                      desc: "Upskill your workforce with real-world training",
+                      href: "https://kulvix.com/services/tech-academy",
+                    },
+                    {
+                      title: "Tech Services",
+                      desc: "Custom software, digital platforms & integration",
+                      href: "https://kulvix.com/services",
+                    },
+                  ].map((item) => (
+                    <Link
+                      key={item.title}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start justify-between gap-3 px-4 py-3 hover:bg-gray-50 transition-colors duration-200 gap-5 items-center"
+                    >
+                      {/* Text */}
+                      <div>
+                        <p className="font-medium text-gray-900">{item.title}</p>
+                        <p className="text-[11px] text-gray-500 leading-4">{item.desc}</p>
+                      </div>
+                      {/* External link icon */}
+                      <ArrowUpRight size={16} />
+                    </Link>
+                  ))}
+                </motion.div>
+
+              )}
+            </AnimatePresence>
+          </div>
+
+
+
+
+
+
+
+
+
+
               <Link href="/about" onClick={() => setOpen(false)}>About</Link>
-              <Link href="/products" onClick={() => setOpen(false)}>Products</Link>
-              <Link href="/solutions" onClick={() => setOpen(false)}>Solutions</Link>
-              <Link href="/blog" onClick={() => setOpen(false)}>Blog</Link>
-              <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
+              {/* <Link href="/blog" onClick={() => setOpen(false)}>Blog</Link> */}
+              {/* <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link> */}
               {/* <Link href="/academy" onClick={() => setOpen(false)}>KUTA</Link> */}
               <CTAButton
                 label="Try Restock"
@@ -258,7 +371,7 @@ export default function Navbar() {
                 dropdownItems={[
                   { title: 'Restock App', href: 'https://restock.kulvix.com', external: true },
                   { title: 'Apply for KUTA', href: 'https://kulvix.com/services/tech-academy', external: true },
-                  { title: 'Contact Sales', href: '/contact' },
+                  // { title: 'Contact Sales', href: '/contact' },
                   { title: 'Work with Us', href: 'https://jobs.kulvix.com', external: true },
                 ]}
               />
