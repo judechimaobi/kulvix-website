@@ -5,7 +5,7 @@ type AppRoutes = "/" | "/about" | "/blog" | "/contact" | "/products"
 type AppRouteHandlerRoutes = "/api/contact"
 type PageRoutes = never
 type LayoutRoutes = "/"
-type RedirectRoutes = never
+type RedirectRoutes = "/services/[[...path]]"
 type RewriteRoutes = never
 type Routes = AppRoutes | PageRoutes | LayoutRoutes | RedirectRoutes | RewriteRoutes | AppRouteHandlerRoutes
 
@@ -17,6 +17,7 @@ interface ParamMap {
   "/blog": {}
   "/contact": {}
   "/products": {}
+  "/services/[[...path]]": { "path"?: string[]; }
 }
 
 
