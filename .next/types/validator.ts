@@ -92,10 +92,37 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
   type __Unused = __Check
 }
 
+// Validate ../../app/solutions/digital-transformation/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/solutions/digital-transformation">> = Specific
+  const handler = {} as typeof import("../../app/solutions/digital-transformation/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../app/solutions/page.tsx
 {
   type __IsExpected<Specific extends AppPageConfig<"/solutions">> = Specific
   const handler = {} as typeof import("../../app/solutions/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/solutions/smart-ecommerce/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/solutions/smart-ecommerce">> = Specific
+  const handler = {} as typeof import("../../app/solutions/smart-ecommerce/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/solutions/tech-education/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/solutions/tech-education">> = Specific
+  const handler = {} as typeof import("../../app/solutions/tech-education/page.js")
   type __Check = __IsExpected<typeof handler>
   // @ts-ignore
   type __Unused = __Check

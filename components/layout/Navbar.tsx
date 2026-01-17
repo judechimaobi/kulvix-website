@@ -151,9 +151,9 @@ export default function Navbar() {
                   transition={{ duration: 0.2 }}
                   className="absolute top-6 left-0 min-w-72 bg-white border border-gray-200 rounded-lg overflow-hidden"
                 >
-                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Digital Transformation for Businesses</Link>
-                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Smart Commerce & Logistics Solution</Link>
-                  <Link href="/solutions" className="block px-4 py-2 hover:bg-gray-100">Tech Empowerment & Workforce Upskilling</Link>
+                  <Link href="/solutions/digital-transformation" className="block px-4 py-2 hover:bg-gray-100">Digital Transformation for Businesses</Link>
+                  <Link href="/solutions/tech-education" className="block px-4 py-2 hover:bg-gray-100">Tech Education & Empowerment</Link>
+                  <Link href="/solutions/smart-ecommerce" className="block px-4 py-2 hover:bg-gray-100">Smart Commerce & Logistics Solution</Link>
                 </motion.div>
               )}
             </AnimatePresence>

@@ -1,5 +1,5 @@
 {
   "/page": "app/page.js",
-  "/contact/page": "app/contact/page.js",
-  "/solutions/page": "app/solutions/page.js"
+  "/solutions/digital-transformation/page": "app/solutions/digital-transformation/page.js",
+  "/solutions/smart-ecommerce/page": "app/solutions/smart-ecommerce/page.js"
 }

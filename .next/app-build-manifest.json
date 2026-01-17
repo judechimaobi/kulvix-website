@@ -11,15 +11,15 @@
       "static/chunks/main-app.js",
       "static/chunks/app/page.js"
     ],
-    "/contact/page": [
+    "/solutions/digital-transformation/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/contact/page.js"
+      "static/chunks/app/solutions/digital-transformation/page.js"
     ],
-    "/solutions/page": [
+    "/solutions/smart-ecommerce/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/solutions/page.js"
+      "static/chunks/app/solutions/smart-ecommerce/page.js"
     ]
   }
 }
